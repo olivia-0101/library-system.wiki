@@ -1,0 +1,2 @@
+<img width="1703" height="387" alt="hard-coded book dataset" src="https://github.com/user-attachments/assets/61fbc133-9731-41ad-b8b3-7e79e25a3f94" />
+Here I hard-coded in a book dataset of 10 books so that there is a small sample size to start with. I've taken these from a csv file online that I will later attempt to code into my project.

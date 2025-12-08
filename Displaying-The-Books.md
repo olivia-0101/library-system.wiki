@@ -1,0 +1,2 @@
+<img width="1801" height="1247" alt="books being displayed" src="https://github.com/user-attachments/assets/d5252463-8652-47a4-81db-16f065b76827" />
+I had issues with displaying the books, so did lots of debugging and then decided to cut it right down and remove the library class so that I could focus on actually successfully printing the books. Here you can see them all having been successfully printed.

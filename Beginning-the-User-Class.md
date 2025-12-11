@@ -1,0 +1,2 @@
+<img width="1428" height="472" alt="user class" src="https://github.com/user-attachments/assets/8df0467b-dfc0-403b-ab9b-d9d73b166052" />
+Here I added the first draft of the User Class, debugging as I went. I originally forgot to put an = before the [] on the 'self.borrowed_books = []' line and had to correct this so that it would function. This gives the program the ability to edit the user's number of borrowed books, and for the system to return books by removing it from the user's list of borrowed books.
